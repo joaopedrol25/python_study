@@ -1,0 +1,7 @@
+num = int(input("Digite um número: "))
+
+print(f"o dobro desse número é {num*2}")
+
+print(f"O triplo desse número é {num*3}")
+
+print(f"A raiz quadrada desse número é {num**(1/2)}")
